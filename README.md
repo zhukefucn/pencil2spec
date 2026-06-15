@@ -1,0 +1,2 @@
+# pencil2spec
+从pencil产出物到需求和视觉规格说明书的全过程skill，需要产生html
